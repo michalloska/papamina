@@ -1,5 +1,9 @@
 # Historia wydań
 
+## 1.3.2
+
+- Polska etykieta **Zezwalaj na wygaszanie ekranu** i polski komunikat błędu tej opcji.
+
 ## 1.3.1
 
 - Nowa opcja **Włącz na → 15 min**.
@@ -11,7 +15,7 @@
 
 ## 1.2
 
-- Zapamiętywana opcja **Allow Screen Sleep**.
+- Opcja zezwalająca na wygaszanie ekranu z zapamiętywaniem wyboru.
 - Uniwersalny instalator DMG.
 
 ## 1.1

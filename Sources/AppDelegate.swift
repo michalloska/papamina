@@ -66,7 +66,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         do {
             try sleepInhibitor.setAllowsScreenSleep(!sleepInhibitor.allowsScreenSleep)
         } catch {
-            showError("Nie udało się zmienić ustawienia Allow Screen Sleep", error: error)
+            showError("Nie udało się zmienić ustawienia wygaszania ekranu", error: error)
         }
     }
 
@@ -144,7 +144,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         timed.submenu = durations
 
         let screenSleep = menu.addItem(
-            withTitle: "Allow Screen Sleep", action: #selector(toggleScreenSleep), keyEquivalent: ""
+            withTitle: "Zezwalaj na wygaszanie ekranu", action: #selector(toggleScreenSleep), keyEquivalent: ""
         )
         screenSleep.target = self
         screenSleep.state = sleepInhibitor.allowsScreenSleep ? .on : .off

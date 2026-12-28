@@ -27,7 +27,7 @@ Aktualne wydania są podpisane lokalnie (ad hoc). Przy pierwszym uruchomieniu po
 
 - Kliknij ikonę, aby przełączyć **ON** (żółta) lub **OFF** (szara).
 - Pod prawym przyciskiem wybierz **Włącz na** i ustaw 15 lub 30 minut, 1–4, 6 albo 8 godzin. Menu pokazuje godzinę zakończenia. Opcja **Bez limitu** anuluje odliczanie.
-- **Allow Screen Sleep** pozwala wygasić ekran podczas podtrzymywania pracy Maca. Opcja jest domyślnie odznaczona, a aplikacja zapamiętuje wybór.
+- **Zezwalaj na wygaszanie ekranu** pozwala wygasić ekran podczas podtrzymywania pracy Maca. Opcja jest domyślnie odznaczona, a aplikacja zapamiętuje wybór.
 - Aplikacja uruchamia się po zalogowaniu w trybie **OFF**. Ręczne uśpienie lub zamknięcie klapy kończy aktywną sesję.
 
 ## Budowanie lokalnie
