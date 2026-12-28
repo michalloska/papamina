@@ -5,3 +5,5 @@ Każde nowe wydanie aplikacji dostaje własny commit, wpis w `CHANGELOG.md` i op
 Po wypchnięciu tagu do repozytorium na GitHubie workflow publikuje odpowiadający mu GitHub Release. Wysyłaj zmiany do zdalnego repozytorium za zgodą użytkownika.
 
 Instrukcje budowania i publikowania są w [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Zmiany do `main` przechodzą przez pull request z akceptacją właściciela kodu `@michalloska`.
