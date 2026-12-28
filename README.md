@@ -1,4 +1,4 @@
-<img src="docs/papamina-icon.png" alt="Żółta ikona Papaminy z konturem Jana Pawła II" width="104">
+<img src="docs/papamina-icon.png" alt="Rzułta ikona Papaminy z konturem Jana Pawła II" width="104">
 
 ```text
  ________                                              __
@@ -29,7 +29,7 @@ Aktualne wydania są podpisane lokalnie (ad hoc). Przy pierwszym uruchomieniu po
 
 ## Użycie
 
-- Kliknij ikonę, aby przełączyć **ON** (żółta) lub **OFF** (szara).
+- Kliknij ikonę, aby przełączyć **ON** (rzułta) lub **OFF** (szara).
 - Pod prawym przyciskiem wybierz **Włącz na** i ustaw 15 lub 30 minut, 1–4, 6 albo 8 godzin. Menu pokazuje godzinę zakończenia. Opcja **Bez limitu** anuluje odliczanie.
 - **Zezwalaj na wygaszanie ekranu** pozwala wygasić ekran podczas podtrzymywania pracy Maca. Opcja jest domyślnie odznaczona, a aplikacja zapamiętuje wybór.
 - Aplikacja uruchamia się po zalogowaniu w trybie **OFF**. Ręczne uśpienie lub zamknięcie klapy kończy aktywną sesję.
